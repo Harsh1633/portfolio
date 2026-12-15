@@ -13,163 +13,86 @@ export interface SkillSection {
 }
 
 export const skillsetData: SkillSection[] = [
-
-  /* ================= CORE LANGUAGES ================= */
-
   {
     id: "languages",
-    label: "Programming Languages",
-    stack: "Dart • Python • JavaScript • Kotlin",
+    label: "Languages",
+    stack: "Dart · Python · JavaScript · Kotlin · HTML/CSS · SQL",
     skills: [
-      {
-        title: "Dart",
-        description: "Primary language for Flutter apps with strong typing and async patterns",
-      },
-      {
-        title: "Python",
-        description: "Logic building, scripting, APIs, and DSA fundamentals",
-      },
-      {
-        title: "JavaScript",
-        description: "Frontend logic and web interactions",
-      },
-      {
-        title: "Kotlin",
-        description: "Basic Android development and native integration",
-      },
+      { title: "Dart", description: "Primary language for Flutter apps, with strong typing and asynchronous patterns." },
+      { title: "Python", description: "Scripting, API fundamentals, logic building, and data-structure practice." },
+      { title: "JavaScript", description: "Frontend logic and web interactions." },
+      { title: "Kotlin", description: "Foundational Android development and native integrations." },
+      { title: "HTML5 / CSS3", description: "Structure and styling for web interfaces." },
+      { title: "SQL", description: "Relational data modeling, queries, and reporting fundamentals." },
     ],
   },
-
-  /* ================= APP & WEB ================= */
-
   {
-    id: "frontend",
-    label: "App & Web Development",
-    stack: "Flutter • ReactJS",
+    id: "mobile",
+    label: "Mobile Development",
+    stack: "Flutter · Dart · Android · iOS",
     skills: [
-      {
-        title: "Flutter",
-        description: "Cross-platform mobile apps with clean UI, forms, validation, and API integration",
-      },
-      {
-        title: "Flutter Architecture",
-        description: "State management, modular screens, reusable widgets",
-      },
-      {
-        title: "ReactJS",
-        description: "Component-driven web apps and UI composition",
-      },
+      { title: "Flutter", description: "Cross-platform apps with polished UI, forms, validation, and API integration." },
+      { title: "Flutter Architecture", description: "Modular screens, reusable widgets, and state-driven interfaces." },
+      { title: "Platform Releases", description: "Android and iOS builds, certificates, provisioning, and TestFlight releases." },
+      { title: "Mobile Integrations", description: "Experience with Geolocator, Dio, and Flutter Email Launcher." },
     ],
-    usagePatterns: [
-      "Form-heavy workflows",
-      "State-driven UI updates",
-      "Reusable component architecture",
+    usagePatterns: ["Form-heavy workflows", "Adaptive layouts", "Reusable UI components"],
+  },
+  {
+    id: "web",
+    label: "Web Development",
+    stack: "React · JavaScript",
+    skills: [
+      { title: "React", description: "Component-driven web interfaces and reusable UI composition." },
     ],
   },
-
-  /* ================= BACKEND & APIs ================= */
-
   {
-    id: "backend",
+    id: "state",
+    label: "State Management",
+    stack: "Cubit · Bloc · GetX",
+    skills: [
+      { title: "Cubit", description: "Used to coordinate state and navigation in Flutter applications." },
+      { title: "Bloc", description: "State-management experience for structured Flutter workflows." },
+      { title: "GetX", description: "State management used in Flutter application development." },
+    ],
+    usagePatterns: ["State-driven UI updates", "Structured application flows"],
+  },
+  {
+    id: "apis",
     label: "Backend & APIs",
-    stack: "Firebase • REST APIs",
+    stack: "REST APIs · WebSockets · Firebase",
     skills: [
-      {
-        title: "REST API Integration",
-        description: "Consuming APIs, request handling, error states, and token-based flows",
-      },
-      {
-        title: "Firebase Authentication",
-        description: "OTP, session handling, and user identity management",
-      },
-      {
-        title: "Firebase Firestore",
-        description: "Realtime data storage and structured collections",
-      },
-      {
-        title: "Backend Concepts",
-        description: "API-first design, request lifecycle, and data contracts",
-      },
+      { title: "REST API Integration", description: "Request handling, validation, error states, and token-based flows." },
+      { title: "WebSockets", description: "Real-time financial data and live trading updates." },
+      { title: "Firebase Authentication", description: "OTP, session handling, and user identity management." },
+      { title: "Firebase Firestore", description: "Realtime data storage and structured document collections." },
+      { title: "API Concepts", description: "API-first thinking, request lifecycles, and data contracts." },
     ],
-    usagePatterns: [
-      "API-driven mobile applications",
-      "Secure data submission flows",
-      "Graceful error handling",
-    ],
+    usagePatterns: ["API-driven mobile applications", "Secure data submission", "Graceful error handling"],
   },
-
-  /* ================= DATABASES ================= */
-
-  {
-    id: "databases",
-    label: "Databases",
-    stack: "SQL • Firestore",
-    skills: [
-      {
-        title: "SQL",
-        description: "Relational data modeling, queries, and reporting basics",
-      },
-      {
-        title: "Firestore",
-        description: "NoSQL document-based data design",
-      },
-    ],
-  },
-
-  /* ================= TOOLS & WORKFLOW ================= */
-
   {
     id: "tools",
     label: "Tools & Workflow",
-    stack: "Git • Postman • Android Studio • Azure DevOps • Jira",
+    stack: "Git · Postman · Android Studio · Xcode · Azure DevOps",
     skills: [
-      {
-        title: "Git & GitHub",
-        description: "Version control, branching, and collaboration",
-      },
-      {
-        title: "Postman",
-        description: "API testing, debugging, and request validation",
-      },
-      {
-        title: "Android Studio / VS Code",
-        description: "Flutter development, debugging, and build tools",
-      },
-      {
-        title: "Azure DevOps",
-        description: "Work items, repositories, and sprint tracking",
-      },
-      {
-        title: "Jira",
-        description: "Agile boards, task tracking, and team workflows",
-      },
+      { title: "Git, GitHub & GitLab", description: "Version control, branching, and team collaboration." },
+      { title: "Postman", description: "API testing, debugging, and request validation." },
+      { title: "Android Studio, Xcode & VS Code", description: "Mobile development, debugging, and build tools." },
+      { title: "Azure DevOps & Jira", description: "Work items, repositories, sprint tracking, and team workflows." },
+      { title: "Figma & Mantis", description: "Design collaboration and issue tracking." },
+      { title: "CI/CD", description: "Automated deployment workflows for application releases." },
     ],
   },
-
-  /* ================= DOMAIN KNOWLEDGE ================= */
-
   {
     id: "domain",
-    label: "Domain Knowledge",
-    stack: "Fintech • LOS • LMS",
+    label: "Fintech Product Knowledge",
+    stack: "Fintech · LOS · LMS · Trading",
     skills: [
-      {
-        title: "Fintech Applications",
-        description: "Customer onboarding, document flows, and compliance-driven UI",
-      },
-      {
-        title: "LOS (Loan Origination System)",
-        description: "End-to-end loan application journey and validations",
-      },
-      {
-        title: "LMS (Loan Management System)",
-        description: "Post-disbursement flows, repayments, and account lifecycle",
-      },
+      { title: "Fintech Applications", description: "Customer onboarding, document flows, and compliance-driven UI." },
+      { title: "Loan Origination Systems", description: "Loan application journeys, eligibility checks, and validations." },
+      { title: "Loan Management Systems", description: "Post-disbursement flows, repayments, and account lifecycle." },
+      { title: "Trading & Investments", description: "Buy/sell flows, bond discovery, portfolio views, and financial data." },
     ],
-    notes: [
-      "Form accuracy is critical",
-      "Data integrity over UI shortcuts",
-      "Compliance-driven product thinking",
-    ],
+    notes: ["Form accuracy matters", "Data integrity over UI shortcuts", "Compliance-aware product thinking"],
   },
 ];
