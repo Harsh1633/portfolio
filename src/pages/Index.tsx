@@ -1,47 +1,37 @@
 import Hero from "@/components/Hero";
-import MatrixRain from "@/components/MatrixRain";
 import Navbar from "@/components/NavBar";
 import ProjectsTimeline from "@/components/project_components/ProjectsTimeline";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import Skillset from "@/components/Skillset";
-import { useEffect } from "react";
-import { useLocation } from "react-router-dom";
+import Experience from "@/components/Experience";
+import Education from "@/components/Education";
+import SectionHeading from "@/components/SectionHeading";
+import { profile } from "@/data/portfolio";
 
-const Index = () => {
-  const { hash } = useLocation();
+const Index = () => (
+  <main className="portfolio-shell">
+    <Navbar />
+    <Hero />
 
-  useEffect(() => {
-    if (!hash) return;
+    <section className="content-section about-section" id="about">
+      <div className="page-container about-layout">
+        <SectionHeading eyebrow="About" title="An engineer who cares about the details." />
+        <div className="about-copy">
+          {profile.about.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+        </div>
+      </div>
+    </section>
 
-    const sectionMap: Record<string, string> = {
-      "#work": "projects",
-      "#about": "about",
-      "#skillset": "skillset",
-      "#contact": "contact",
-    };
-
-    const targetId = sectionMap[hash];
-    if (!targetId) return;
-
-    // wait for DOM to render
-    setTimeout(() => {
-      const el = document.getElementById(targetId);
-      el?.scrollIntoView({ behavior: "smooth", block: "start" });
-    }, 50);
-  }, [hash]);
-
-  return (
-    <main className="relative min-h-screen bg-background overflow-hidden">
-      <MatrixRain />
-      <Navbar />
-      <Hero />
-      <ProjectsTimeline />
-      <Skillset />
-      <Contact />
-      <Footer />
-    </main>
-  );
-};
+    <Experience />
+    <ProjectsTimeline />
+    <Skillset />
+    <Education />
+    <Contact />
+    <Footer />
+  </main>
+);
 
 export default Index;

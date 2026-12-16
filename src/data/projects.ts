@@ -106,11 +106,9 @@ Real-time buy and sell flows with accurate pricing and return calculations. A co
     title: "Spark IRIS",
     image: spark_iris,
     shortDescription: "Next-Gen reporting platform for Spark PW delivering secure, real-time financial insights.",
-    fullDescription: `A full-featured fitness tracking application built with Flutter. 
-    Tracks workouts, nutrition, and progress with beautiful visualizations and gamification elements.
-    
-    Includes social features for competing with friends, custom workout builders, 
-    and integration with popular fitness wearables.`,
+    fullDescription: `Spark IRIS is a reporting platform for Spark PWM, focused on secure access to financial and operational insights. The app includes role-based access for admins, relationship managers, clients, and operations, with dashboards for operational metrics.
+
+    It integrates with existing platforms such as Sprint through web views, supports Microsoft ADID login with 2FA-enabled access, and synchronizes transactional and portfolio data in real time. The project emphasizes VAPT-compliant security.`,
     icon: "Smartphone",
     technologies: ["Flutter", "Javascript", "GetX","Azure Devops"],
     features: [
