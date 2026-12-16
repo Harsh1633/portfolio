@@ -19,7 +19,7 @@ export interface EducationRecord {
 
 export const profile = {
   name: "Harsh Chelimela",
-  title: "Flutter Application Developer",
+  title: "Mobile Developer",
   location: "Mumbai, India",
   email: "harshchelimela123@gmail.com",
   phone: "+91 98675 99435",
@@ -35,7 +35,7 @@ export const profile = {
 
 export const workExperience: WorkExperience[] = [
   {
-    role: "Flutter Application Developer",
+    role: "Mobile Developer",
     company: "Finoux Solutions",
     location: "Mumbai, India",
     period: "June 2024 – Present",
